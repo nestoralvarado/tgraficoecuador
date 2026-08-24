@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PÁGINAS WEB CARACAS-VENEZUELA - Desarrollo y Diseño Páginas Web Guayaquil.</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/bootstrap.css?v=1.0">
+    <link rel="stylesheet" href="css/style.css?v=1.0">
+  </head>
+  <body>
+    <!--NavBar-->
+    <nav class="navbar fixed-top navbar-expand-lg bg-body-tertiary text-white">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"> <img src="img/isotipo.svg" class="img-fluid" width="45" alt="Nestor"> </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <!--<span class="navbar-toggler-icon"></span>-->
+           <img src="img/barnav.svg" class="img-fluid"  width="60px"  alt="mio">
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="quienesomos.html">Nosotros</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SERVICIOS
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="disenografico.html">Diseño Gráfico</a></li> 
+                  <li><a class="dropdown-item" href="desarrolloweb.html">Desarrollo Web</a></li>
+                  <li><a class="dropdown-item" href="designtresd.html">Diseño 3D</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="contacto.html">Contacto</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="hosting.html">Hosting</a>
+              </li>
+            </ul>
+            <!-- Right elements -->
+    <div class="d-flex align-items-center">
+        <!-- Icon -->
+        <a class=" me-3 text-reset" href="https://tgrafico.com/reactweb/" target="_blank">
+          <i class="fa-brands fa-github-alt"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/nestor-alvarado-a1a0ab27/" target="_blank" class="me-3 text-reset">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCgmYLjgchMcw6tM7NU7QDNQ?view_as=subscriber" target="_blank"
+          class="me-3 text-reset">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <!-- Right elements -->
+          </div>
+        </div>
+      </nav>
+    <!--Navbar/-->
+ <!--Contacto-->
+    <div class="container-fluid contactg">
+      <div class="container">
+        <div class="text-center">
+          <h1 class="display-2 overkill" style="color: rgba(143, 137, 124, 0.595);">CONTACTO</h1> <hr>
+          <h3 class="slogan">¿Tiene un proyecto en mente?<br>
+Escríbanos para recibir asesoramiento personalizado o solicitar una cotización sin compromiso.<br>
+     <hr class="my-4">
+Complete el formulario...</h3>
+        </div>
+      </div>
+    </div>
+<!--Contacto/-->
+
+<!--Formulario-->
+<div class="container-fluid blink contacto-glass-bg">
+  <div class="container py-5">
+    <form id="contactForm" class="contact-form glass-form" name="contacto" action="/" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      
+      <input type="hidden" name="form-name" value="contacto" />
+      <p class="d-none">
+        <label>No llenar esto si eres humano: <input name="bot-field" /></label>
+      </p>
+
+      <h2 class="fort-glass pb-4">Formulario de Contacto</h2>
+
+      <div class="mb-4 text-start">
+        <label for="name" class="glass-label">Nombre</label>
+        <input type="text" class="form-control glass-input" id="name" name="name" placeholder="Tu nombre completo" pattern="[A-Za-zÀ-ÿ\s]{3,50}" required>
+      </div>
+
+      <div class="mb-4 text-start">
+        <label for="email" class="glass-label">Correo Electrónico</label>
+        <input type="email" class="form-control glass-input" id="email" name="email" placeholder="correo@ejemplo.com" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+      </div>
+
+      <div class="mb-4 text-start">
+        <label for="subject" class="glass-label">Asunto</label>
+        <input type="text" class="form-control glass-input" id="subject" name="subject" placeholder="¿En qué podemos ayudarte?" minlength="3" maxlength="50" required>
+      </div>
+
+      <div class="mb-4 text-start">
+        <label for="message" class="glass-label">Mensaje</label>
+        <textarea class="form-control glass-input" id="message" name="message" rows="5" placeholder="Cuéntanos sobre tu proyecto..." minlength="10" maxlength="500" required></textarea>
+      </div>
+
+      <div class="mt-4 text-start">
+        <button class="btn-glass-submit" type="submit" id="submitBtn">
+          <span class="spinner-border spinner-border-sm d-none me-2" id="btnSpinner" role="status" aria-hidden="true"></span>
+          <i class="fas fa-paper-plane me-2" id="btnIcon"></i>
+          <span id="btnText">Enviar Mensaje</span>
+        </button>
+      </div>
+
+      <div id="formStatus" class="mt-3 text-start fw-bold"></div>
+    </form>
+  </div>
+</div>
+<!--Formulario/-->
+  
+<!--mapaCaracas-->
+<div class="container-fluid bg-white" style="padding: 0px;">
+  <iframe width="100%" height="1000" src="https://maps.google.com/maps?width=&amp;height=1000&amp;hl=en&amp;q=chacao%20caracas%20venezuela+(T-GRAFICO)&amp;ie=UTF8&amp;t=&amp;z=15&amp;iwloc=B&amp;output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+</div>
+<!--mapaCaracas-->
+  <!-- Footer -->
+   <footer class="text-center text-lg-start footpata">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center justify-content-lg-between p-4">
+      <!-- Left -->
+      <div class="me-5 d-none d-lg-block">
+        <span>Get connected with us on social networks:</span>
+      </div>
+      <!-- Left -->
+
+       <!-- Right -->
+       <div>
+        <a href="https://github.com/nestoralvarado" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="mailto:technographicca@gmail.com" class="me-4 text-reset">
+          <i class="fas fa-envelope-open-text"></i>
+        </a>
+        <a href="https://www.instagram.com/technographicca" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/nestor-alvarado-a1a0ab27/" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCgmYLjgchMcw6tM7NU7QDNQ?view_as=subscriber" target="_blank"
+          class="me-4 text-reset">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <!-- Right -->
+    </section>
+     <!-- Section: Social media -->
+      <!--consejo-->
+      <!--intro footer-->
+      <div class="container pt-5 pb-5">
+        <div class="jumbotron">
+          <i class="fa-solid fa-8x fa-bezier-curve"></i>
+          <h2 class="display-3" style="font-family:Montserrat;font-weight:700">Diseño Gráfico!</h2>
+          <p class="lead">El diseño gráfico es la base de una buena estrategia global de comunicación e identidad
+            corporativa.</p>
+          <hr class="my-4">
+          <p class="lead upk">Gracias por visitarnos...</p>
+        </div>
+      </div>
+      <!--intro footer end-->
+      <!--consejo end-->
+
+      <!-- Section: Links  -->
+      <section class="">
+        <div class="container-fluid text-center text-md-start mt-5 p-5">
+          <!-- Grid row -->
+          <div class="row mt-3">
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+              <!-- Content -->
+              <h6 class="text-uppercase fw-bold mb-4" style="font-family:'Montserrat', sans-serif;font-size:1.6rem">
+                <svg xmlns="http://www.w3.org/2000/svg" width="66" height="66" fill="currentColor" class="bi bi-circle"
+                  viewBox="-160 0 348 348">
+                  <path
+                    d="M 0,0
+                    C 88.183,0 160.307,72.124 160.307,160.307 160.307,248.49 88.183,320.614 0,320.614 -88.183,320.614 -160.307,248.49 -160.307,160.307 -160.307,72.124 -88.183,0 0,0
+
+                    m 0,80.550327
+                    c -45.155351,0 -79.756673,36.095663 -79.756673,79.756673 0,43.66188 34.601322,79.75667 79.756673,79.75667 45.155351,0 79.756673,-36.09479 79.756673,-79.75667
+                    C 79.756673,116.64599 45.155351,80.550327 0,80.550327" />
+                </svg></i>T-GRÅFICO
+              </h6>
+              <p class="lead">
+                ESTUDIO CREATIVO: <br>
+                Desarrollo Web, Diseño Gráfico y 3D
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase mb-4">
+                Productos
+              </h6>
+              <p>
+                <a href="#!" class="text-reset">Desarrollo Web</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Diseño Gráfico</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Edición de Videos</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Dominios</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase mb-4">
+                PaaS y Serverless
+              </h6>
+
+              <p>
+                <a href="#!" class="text-reset">Cloud Platform</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Motion Graphic</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">3D</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">ASCII</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4" style="text-align: right">
+              <!-- Links -->
+              <h6 class="text-uppercase mb-4">
+                Contacto
+              </h6>
+              <p><i class="fas fa-2x fa-home me-3"></i>Avenida Francisco de Miranda, Caracas, Venezuela | Guayaquil, Los Ceibos, Ecuador</p>
+              <p>
+                <i class="fas fa-2x fa-envelope me-3"></i>
+                technographicca@gmail.com
+              </p>
+              <p><i class="fas fa-2x fa-phone me-3"></i>...</p>
+              <p><i class="fab fa-3x fa-whatsapp"></i> ¡#@$*&%‡†!</p>
+            </div>
+            <!-- Grid column -->
+          </div>
+          <!-- Grid row -->
+        </div>
+      </section>
+      <!-- Section: Links  -->
+
+      <!-- Copyright -->
+      <div class="text-center py-5" style="background-color: rgba(0, 0, 0, 0.05);">
+        © 2026 Copyright:
+        <a class="text-reset fw-bold" href="https://tgrafico.com/" target="_blank">T-GRÅFICO.COM</a>
+      </div>
+      <!-- Copyright -->
+    </footer>
+    <!-- Footer -->
+    <!--footer end-->
+
+  <script src="https://kit.fontawesome.com/1b3801ed41.js" crossorigin="anonymous"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/main.js?v=2.0"></script>
+  </body>
+</html>
